@@ -22,9 +22,9 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 1ad2d335425f6b3b89073449ff17d50dec880e19
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1325'
-ht-degree: 88%
+ht-degree: 100%
 ---
 # Feuille de route des versions d’[!DNL Experience Manager] {#aem-releases-roadmap}
 
@@ -51,30 +51,30 @@ Les prochaines versions d’[!DNL Experience Manager] as a [!DNL Cloud Servic
 
 | Version | Événement | Planification | Statut |
 |---|---|---|---|
-| Version de maintenance [27293](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-8-0#release-27293) | Mise à jour automatique | 3-5 août 2026 | Mise à jour |
-| Version de maintenance [27673](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-8-0#release-27673) | Mise à jour automatique | 17-19 août 2026 | Mise à jour |
+| Version de maintenance [27293](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-8-0#release-27293) | Mise à jour automatique | 3-5 août 2026 | Mis à jour |
+| Version de maintenance [27673](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-8-0#release-27673) | Mise à jour automatique | 17-19 août 2026 | Mis à jour |
 | Disponibilité des fonctionnalités [2026.8.0](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-8-0) | Activation des fonctionnalités | 27 août 2026 | Activé |
-| Version de maintenance [27830](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-9-0#release-27830) | Mise à jour automatique | 31 août-2 septembre 2026 | Mise à jour |
+| Version de maintenance [27830](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-9-0#release-27830) | Mise à jour automatique | 31 août-2 septembre 2026 | Mis à jour |
 | Disponibilité des fonctionnalités [2026.9.0](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-9-0) | Activation des fonctionnalités | 24 septembre 2026 | Activé |
-| Version de maintenance [28386](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-28386) | Mise à jour automatique | 28-30 septembre 2026 | Mise à jour |
+| Version de maintenance [28386](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-28386) | Mise à jour automatique | 28-30 septembre 2026 | Mis à jour |
 | Version de maintenance [28871](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-28871) | Mise à jour automatique | 12-14 octobre 2026 | Mis à jour |
 | Version de maintenance [29023](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-10-0#release-29023) | Mise à jour automatique | 26-28 octobre 2026 | Mis à jour |
 | Disponibilité des fonctionnalités [2026.10.0](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/release-notes/2026/2026-10-0) | Activation des fonctionnalités | 29 octobre 2026 | Activé |
 | Version de maintenance [29251](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/2026/2026-11-0#release-29251) | Mise à jour automatique | 9-11 novembre 2026 | Mis à jour |
-| Mise À Jour Des Fonctionnalités [2026.11.0](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Activation des fonctionnalités | 19 novembre 2026 | Activé |
+| Disponibilité des fonctionnalités [2026.11.0](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current) | Activation des fonctionnalités | 19 novembre 2026 | Activé |
 
 ### Versions [!DNL Cloud Service] à venir {#upcoming}
 
 | Version | Événement | Planification | Statut |
 |---|---|---|---|
-| Version De Maintenance [29643](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Mise à jour automatique | 7-9 décembre 2026 | Cible |
+| Version de maintenance [29643](https://experienceleague.adobe.com/fr/docs/experience-manager-cloud-service/content/release-notes/maintenance/latest) | Mise à jour automatique | 7-9 décembre 2026 | Cible |
 | Disponibilité des fonctionnalités 2026.12.0 | Activation des fonctionnalités | 10 décembre 2026 | Cible |
-| Version de maintenance | Mise à jour automatique | 11-13 Janvier 2027 | Cible |
-| Version de maintenance | Mise à jour automatique | 25-27 Janvier 2027 | Cible |
-| Version 2027.1.0 | Activation des fonctionnalités | 28 janvier 2027 | Cible |
-| Version de maintenance | Mise à jour automatique | 8-10 Février 2027 | Cible |
-| Version de maintenance | Mise à jour automatique | 22-24 Février 2027 | Cible |
-| Version 2027.2.0 | Activation des fonctionnalités | 25 Février 2027 | Cible |
+| Version de maintenance | Mise à jour automatique | 11-13 janvier 2027 | Cible |
+| Version de maintenance | Mise à jour automatique | 25-27 janvier 2027 | Cible |
+| Disponibilité des fonctionnalités 2027.1.0 | Activation des fonctionnalités | 28 janvier 2027 | Cible |
+| Version de maintenance | Mise à jour automatique | 8-10 février 2027 | Cible |
+| Version de maintenance | Mise à jour automatique | 22-24 février 2027 | Cible |
+| Disponibilité des fonctionnalités 2027.2.0 | Activation des fonctionnalités | 25 février 2027 | Cible |
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Les mises à jour du produit LTS [!DNL Experience Manager] 6.5 sont fournies pa
 
 >[!NOTE]
 >
-> Adobe recommande d’adopter chaque pack de services AEM 6.5 LTS dès qu’il est disponible. Planifiez les mises à jour trimestrielles pour bénéficier des dernières fonctionnalités, améliorations et correctifs de bugs.
+> Adobe recommande d’adopter chaque pack de services AEM 6.5 LTS dès qu’il est disponible.Planifiez les mises à jour trimestrielles pour bénéficier des dernières fonctionnalités, améliorations et corrections de bugs.
 > 
 > Les correctifs de sécurité ne sont disponibles que pour le dernier pack de services.
 
@@ -121,7 +121,7 @@ Les mises à jour du produit [!DNL Experience Manager] 6.5 sont fournies par le
 | [!DNL Experience Manager] 6.5 [Pack de services 23](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/service-pack/6-5-23) | 6.5.23.0 | Pack de services | 22 mai 2025 | Activé |
 | [!DNL Experience Manager] 6.5 [Pack de services 24](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/service-pack/6-5-24) | 6.5.24.0 | Pack de services | jeudi 26 novembre 2025 | Activé |
 | [Pack de services 25](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/service-pack/6-5-25) d’[!DNL Experience Manager] 6.5 | 6.5.25.0 | Pack de services | 21 mai 2026 | Activé |
-| [!DNL Experience Manager] 6.5 [Service Pack 26](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/release-notes) | 6.5.26.0 | Pack de services | 12 novembre 2026 | Cible |
+| [Pack de services 26](https://experienceleague.adobe.com/fr/docs/experience-manager-65/content/release-notes/release-notes) d’[!DNL Experience Manager] 6.5 | 6.5.26.0 | Pack de services | 12 novembre 2026 | Cible |
 
 >[!AVAILABILITY]
 >
@@ -136,7 +136,7 @@ Les mises à jour du produit [!DNL Experience Manager] 6.5 sont fournies par le
 >
 > 6.5.26.0 est la dernière version du pack de services prise en charge pour AEM 6.5.
 >
-> Chaque pack de services est pris en charge pendant 18 mois maximum à compter de sa publication (jusqu’au 28 février 2027). Voir nos [périodes d’assistance technique et produit](https://helpx.adobe.com/fr/support/programs/eol-matrix.html#cq). Si vous avez approuvé la prise en charge étendue de 6.5 jusqu’en février 2028, les correctifs de sécurité ne seront disponibles que sur le dernier pack de services 26 publié.
+> Chaque pack de services est pris en charge pendant 18 mois maximum à compter de sa publication (jusqu’au 28 février 2027). Voir nos [périodes d’assistance technique et produit](https://helpx.adobe.com/fr/support/programs/eol-matrix.html#cq). Si vous avez approuvé la prise en charge étendue de la version 6.5 jusqu’en février 2028, les correctifs de sécurité ne seront disponibles que sur le dernier pack de services 26 publié.
 
 >[!NOTE]
 >
